@@ -27,9 +27,9 @@ export const Header = () => {
       </div>
 
       {openCart && (
-        <div className="absolute right-5 top-14 max-w-[280px] bg-white text-black border border-gray-950/30 h-fit rounded-lg flex flex-col gap-6 p-2">
+        <div className="absolute right-5 top-14 max-w-[280px] bg-white text-black border border-gray-950/30 h-fit rounded-lg flex flex-col gap-6 p-2 z-50">
           {cart.map((product) => (
-            <div className="flex items-center gap-4">
+            <div key={product.id} className="flex items-center gap-4">
               <img
                 src={product.image}
                 alt={product.title}
@@ -38,6 +38,13 @@ export const Header = () => {
               <h3 className="text-xs">{product.title}</h3>
             </div>
           ))}
+          <Link
+            to="/cart"
+            onClick={() => setOpenCart(false)}
+            className="bg-red-500 text-white text-center py-2 rounded-md hover:bg-red-600 font-semibold text-sm"
+          >
+            Ver carrito completo
+          </Link>
         </div>
       )}
     </div>
