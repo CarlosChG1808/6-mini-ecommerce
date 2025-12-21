@@ -3,8 +3,8 @@ import { createBrowserRouter } from "react-router-dom";
 import HomeScreen from "@/app/home/home";
 import ProductScreen from "@/app/product/product";
 import ProductsScreen from "@/app/products/products";
-import { StoreLayout } from "@/layouts/store-layouts/store-layout";
 import CartScreen from "@/app/cart/cart";
+import { StoreLayout } from "@/layouts/store-layouts/store-layout";
 
 export const router = createBrowserRouter([
   {
@@ -24,8 +24,8 @@ export const router = createBrowserRouter([
         element: <ProductScreen />,
       },
       {
-        path: "/cart",              
-        element: <CartScreen />,    
+        path: "/cart",
+        element: <CartScreen />,
       },
     ],
   },

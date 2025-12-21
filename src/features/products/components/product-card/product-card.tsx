@@ -1,4 +1,4 @@
-import type { Product } from "@/common/types";
+import type { Product } from "@/types/types";
 import { Link } from "react-router-dom";
 
 interface Props {
@@ -13,15 +13,15 @@ export const ProductCard = ({ product }: Props) => {
   return (
     <Link
       to={linkTo}
-      className="border border-gray-600/50 rounded-xl p-4 w-3xs flex flex-col gap-4"
+      className="border border-gray-600/50 dark:border-gray-400/30 rounded-xl p-4 w-3xs flex flex-col gap-4 bg-white dark:bg-slate-800 hover:shadow-2xl hover:scale-105 dark:hover:shadow-slate-700/50 transition-all duration-200"
     >
-      <label className="w-fit px-2 rounded-3xl bg-green-500/50 text-[10px]">
+      <label className="w-fit px-2 rounded-3xl bg-blue-500/70 dark:bg-blue-600/70 text-[10px] text-white">
         {category}
       </label>
-      <img className="w-full h-36" src={image} alt={title} />
-      <h3 className="text-xs font-bold">{title}</h3>
-      <p className="text-xs line-clamp-2">{description}</p>
-      <label>S/. {price}</label>
+      <img className="w-full h-36 object-contain" src={image} alt={title} />
+      <h3 className="text-xs font-bold text-slate-900 dark:text-slate-100">{title}</h3>
+      <p className="text-xs line-clamp-2 text-slate-700 dark:text-slate-300">{description}</p>
+      <label className="text-slate-900 dark:text-slate-100 font-semibold">S/. {price}</label>
     </Link>
   );
 };

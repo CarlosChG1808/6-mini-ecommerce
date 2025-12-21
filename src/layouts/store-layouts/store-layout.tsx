@@ -1,11 +1,11 @@
-import { Header } from "@/common/components/header";
+import { Header } from "@/components/header/header";
 import { Outlet } from "react-router-dom";
 
 export const StoreLayout = () => {
   return (
-    <main>
+    <div className="min-h-screen">
       <Header />
       <Outlet />
-    </main>
+    </div>
   );
 };

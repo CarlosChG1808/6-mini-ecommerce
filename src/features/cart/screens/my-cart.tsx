@@ -25,7 +25,7 @@ export function MyCart() {
         </p>
         <Link
           to="/products"
-          className="bg-red-500 text-white px-6 py-2 rounded-md hover:bg-red-600"
+          className="bg-blue-600 dark:bg-blue-700 text-white px-6 py-2 rounded-md hover:bg-blue-700 dark:hover:bg-blue-800 transition-colors"
         >
           Ir a la tienda
         </Link>
@@ -47,12 +47,12 @@ export function MyCart() {
       <div className="border-t border-gray-300 pt-4">
         <div className="flex justify-between items-center mb-4">
           <span className="text-xl font-semibold">Total:</span>
-          <span className="text-2xl font-bold text-red-500">
+          <span className="text-2xl font-bold text-blue-600 dark:text-blue-400">
             S/. {total.toFixed(2)}
           </span>
         </div>
 
-        <button className="w-full bg-red-500 text-white py-3 rounded-lg hover:bg-red-600 font-semibold">
+        <button className="w-full bg-orange-500 dark:bg-orange-600 text-white py-3 rounded-lg hover:bg-orange-600 dark:hover:bg-orange-700 font-semibold transition-colors">
           Proceder al pago
         </button>
       </div>
